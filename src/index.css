@@ -1,0 +1,10 @@
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #2a2118;
+  background: #fbf6ee;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+}
